@@ -1,0 +1,13 @@
+# each person's own settings (see site.example.sh)
+site.sh
+# per-person subsets: not part of the shared setup
+projects/
+# run-time files
+*/lists/
+*/logs/
+__pycache__/
+*.pyc
+cmip7_daily/history.txt
+cmip7_daily/STOP
+*.tmp
+*.tmp.*

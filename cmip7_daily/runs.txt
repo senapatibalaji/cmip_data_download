@@ -1,0 +1,6 @@
+# The runs (pipeline folders) that daily.sh checks for new data every day.
+# One folder per line: a name in the folder above this one, or a full path. Lines starting with # are skipped.
+# To add a new run: copy one of these folders, edit its config.sh, and add its name here.
+cmip7_picontrol
+cmip7_historical
+cmip7_scenario
